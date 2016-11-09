@@ -36,10 +36,10 @@ Creation Needs:
 ***
 
 ##Game:
- * Each Player will be shown Puzzle #, Category, and Phrase to be solved 
- * Each Player will be given the choice to Spin the Wheel or Solve the Puzzle each round 
-  ** If Player chooses to Spin, spin will be generated based on the Wheel Parameters 
-  ** The Spin can generate a cash prize, a Bankrupt or a Loose Turn 
+ * Each Player will be shown Puzzle #, Category, and Phrase to be solved.
+ * Each Player will be given the choice to Spin the Wheel or Solve the Puzzle each round.
+  ** If Player chooses to Spin, spin will be generated based on the Wheel Parameters.
+  ** The Spin can generate a cash prize, a Bankrupt or a Loose Turn.
  ** If Player gets a Bankrupt then Player’s round cash balance becomes $0 and Looses Turn.
  ** If Player gets a Loose Turn then Player loses turn and round cash balance remains.
  ** If Player gets cash prize then Player is allowed to guess a letter.
