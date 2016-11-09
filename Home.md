@@ -1,7 +1,7 @@
 Creation Needs:
 
-Wheel of Fortune 
-Participating teams must create a WOF game to meet the following parameters: 
+# Wheel of Fortune 
+**Participating teams must create a WOF game to meet the following parameters: **
  1. Allow user to set number of players and number of puzzles to be solved per game 
  2. Give user the option to start a Standard WOF Game or Exit 
  3. Players can Spin the wheel for a cash prize 
@@ -9,36 +9,41 @@ Participating teams must create a WOF game to meet the following parameters:
  5. Player winnings are carried over from puzzle to puzzle 
  6. Displays each player’s game winnings at the end of the game 
 
-Players 
+***
+
+## Players:
  1. Must be identified by name 
  2. Have a game cash balance 
  3. Have a round cash balance 
  4. Can lose a turn 
  5. Can be bankrupted 
 
-Puzzle 
+***
+
+## Puzzle:
  • Made up of 5 Categories 
   1. On the Map 
   2. Event 
   3. Movie Title 
   4. Before & After 
   5. What Are You Doing? 
+
  • Each Category must have 5 Puzzles Phrases 
  • These Categories must be randomly selected for each Game depending on the number of puzzles to be solved per game 
  • Corresponding Puzzles for each Category must also be randomly selected 
  • Each Puzzle Phrase will be hidden with “*” for each character and separated with <space> where appropriate. No special characters such as: ! - & , ? etc. 
 
-Game 
- • Each Player will be shown Puzzle #, Category, and Phrase to be solved 
- • Each Player will be given the choice to Spin the Wheel or Solve the Puzzle each round 
-  o If Player chooses to Spin, spin will be generated based on the Wheel Parameters 
-  o The Spin can generate a cash prize, a Bankrupt or a Loose Turn 
+***
+
+##Game:
+ * Each Player will be shown Puzzle #, Category, and Phrase to be solved 
+ * Each Player will be given the choice to Spin the Wheel or Solve the Puzzle each round 
+  ** If Player chooses to Spin, spin will be generated based on the Wheel Parameters 
+  ** The Spin can generate a cash prize, a Bankrupt or a Loose Turn 
  If Player gets a Bankrupt then Player’s round cash balance becomes $0 and Looses Turn 
-
-
  If Player gets a Loose Turn then Player loses turn and round cash balance remains 
  If Player gets cash prize then Player is allowed to guess a letter 
- • If the letter matches in the Puzzle Phrase then Player wins cash prize times number of letters matched. Show the new round balance and the current state of the Puzzle Phrase 
+ * If the letter matches in the Puzzle Phrase then Player wins cash prize times number of letters matched. Show the new round balance and the current state of the Puzzle Phrase 
  • If Player guesses a letter that has already been guessed then Player loses turn 
  • If Player guesses a letter not in the Puzzle Phrase then Player loses turn 
    o If Player chooses to Solve the Puzzle then Player gets one chance to solve or loses turn. 
