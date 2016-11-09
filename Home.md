@@ -46,7 +46,7 @@ Creation Needs:
  * If the letter matches in the Puzzle Phrase then Player wins cash prize times number of letters matched. Show the new round balance and the current state of the Puzzle Phrase 
  ** If Player guesses a letter that has already been guessed then Player loses turn 
  ** If Player guesses a letter not in the Puzzle Phrase then Player loses turn 
-   * If Player chooses to Solve the Puzzle then Player gets one chance to solve or loses turn. 
+ * If Player chooses to Solve the Puzzle then Player gets one chance to solve or loses turn. 
     ** If Player solution matches Puzzle Phrase then Player wins and that Puzzle Round ends and next Puzzle Round begins if more than one puzzle was chosen at start of game 
     * If Player wins then all Player Round Balances are reset to 0 
     Winning Player game balance is carried forward until the end of the game 
