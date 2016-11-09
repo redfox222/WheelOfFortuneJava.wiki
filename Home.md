@@ -2,12 +2,12 @@ Creation Needs:
 
 Wheel of Fortune 
 Participating teams must create a WOF game to meet the following parameters: 
-1. Allow user to set number of players and number of puzzles to be solved per game 
-2. Give user the option to start a Standard WOF Game or Exit 
-3. Players can Spin the wheel for a cash prize 
-4. Players can Solve the puzzle to win the game 
-5. Player winnings are carried over from puzzle to puzzle 
-6. Displays each player’s game winnings at the end of the game 
+ 1. Allow user to set number of players and number of puzzles to be solved per game 
+ 2. Give user the option to start a Standard WOF Game or Exit 
+ 3. Players can Spin the wheel for a cash prize 
+ 4. Players can Solve the puzzle to win the game 
+ 5. Player winnings are carried over from puzzle to puzzle 
+ 6. Displays each player’s game winnings at the end of the game 
 
 Players 
 1. Must be identified by name 
